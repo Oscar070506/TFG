@@ -1,0 +1,294 @@
+/* === ESTILOS GENERALES === */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  background-color: #041914;
+}
+
+header {
+  background-color: #222222;
+  padding: 10px 0 40px 0;
+  text-align: center;
+}
+
+.h2-title {
+  color: #ffffff;
+  font-size: 2.5em;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  letter-spacing: 1.5px;
+}
+/* ======= HEADER ======== */
+
+.sr-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: #0c8f71;
+  height: 58px;
+  padding: 8px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  font-family: Arial, sans-serif;
+  padding-left: 500px;
+}
+
+.sr-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.sr-logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: bold;
+}
+
+.sr-logo img {
+  width: 24px;
+  height: 24px;
+}
+
+nav {
+  display: flex;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.sr-supporter {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.4);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sr-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.sr-search {
+  background: rgba(255,255,255,0.2);
+  border: none;
+  outline: none;
+  padding: 6px 10px;
+  border-radius: 6px;
+  color: white;
+}
+
+.sr-login {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.sr-signup {
+  background: white;
+  color: #0c8f71;
+  padding: 6px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* ======= BUSCADOR =======*/
+
+.search-section {
+  text-align: center;
+  margin: 25px 0;
+}
+
+.search-bar {
+  width: 60%;
+  max-width: 500px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+/* ==== PAGINA INICIO====*/
+
+.home-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  gap: 40px;
+}
+
+.home-logo {
+  width: 700px;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 1s ease;
+}
+
+.home-logo.show {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.home-button {
+  padding: 15px 40px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  border-radius: 12px;
+  border: 2px solid #ffffff;
+  background-color: #0c8f71;
+  color: white;
+  cursor: pointer;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1s ease;
+}
+
+.home-button.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.button-group {
+  display: flex;
+  gap: 30px;
+}
+
+/* ===== CATÁLOGO =====*/
+
+.catalog-container{
+  display: flex;
+  justify-content: center;
+  background-color: rgb(33, 43, 37);
+  margin: 0 auto;
+  padding-top: 50px;
+  width: fit-content;
+  height: fit-content;
+}
+
+
+.catalog-speedrun {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 20px 40px;
+}
+
+.speedrun-card {
+  display: flex;
+  align-items: center;
+  background: #000000;
+  border-radius: 12px;
+  height: 110px;
+  width: 500px;
+  border: 2px solid #ffffff;
+  transition: 0.2s;
+}
+
+.speedrun-card:hover {
+  background: #0c8f71;
+  transform: scale(1.01);
+  
+}
+
+.speedrun-cover {
+  position: relative;
+  width: 200px;
+  height: 110px;
+  background: center/cover no-repeat;
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, rgba(0,0,0,1), rgba(0,0,0,0));
+  mask-image: linear-gradient(to right, rgba(0,0,0,1), rgba(0,0,0,0));
+}
+
+
+.speedrun-title {
+  font-size: 22px;
+  font-weight: 600;
+  width: 175px;
+  color: #ffffff;
+}
+
+.speedrun-active-players{
+  font-size: 12px;
+  color: rgb(255, 255, 255);
+  position: relative;
+  top: 22px;
+  border: 2px solid rgb(49, 49, 49);
+  background-color: rgb(145, 143, 143);
+  border-radius: 8px;
+  padding: 4px;
+}
+
+/* === SECCIÓN DE CATEGORÍAS === */
+
+.game-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 60px;
+    padding: 20px;
+}
+
+#game-title {
+    color: #ffffff;
+    font-size: 3rem;       
+    font-weight: 800;
+    margin-bottom: 40px;
+    letter-spacing: 2px;    
+    text-align: center;
+}
+
+#list-categories {
+    display: flex;
+    flex-direction: column; 
+    gap: 35px;              
+    width: 100%;
+    align-items: center;   
+}
+
+/* === CARD DE CATEGORÍAS === */
+.speedrun-card {
+    display: flex;
+    align-items: center;
+    background: #000;
+    border-radius: 12px;
+    width: 500px;
+    height: 120px;
+    border: 2px solid #ffffff;
+    transition: 0.2s ease;
+    overflow: hidden;
+}
+
+.speedrun-card:hover {
+    background: #0c8f71;
+    transform: scale(1.03);
+}
+
+.speedrun-cover {
+    width: 200px;
+    height: 100%;
+    object-fit: cover;
+}
+
+.speedrun-title {
+    font-size: 22px;
+    color: white;
+    font-weight: 600;
+    padding-left: 20px;
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro / Login</title>
+    <link rel="stylesheet" href="/app/css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h2 class="h2-title">Regístrese en Speedrun's </h2>
+    </header>
+
+    <section class="game-section">
+        <div id="clientForm" class="speedrun-card" style="flex-direction: column; height: auto; padding: 30px; gap: 20px;">
+            <form style="display: flex; flex-direction: column; width: 100%; gap: 15px;">
+                
+                <label for="email" style="color:white; font-weight:600;">Correo Electrónico:</label>
+                <input type="text" id="email" required style="padding:8px; border-radius:6px; border:none; width:100%;">
+
+                <label for="clientPassword" style="color:white; font-weight:600;">Contraseña:</label>
+                <input type="password" id="clientPassword" required style="padding:8px; border-radius:6px; border:none; width:100%;">
+
+                <button type="submit" class="sr-signup" style="width:100%; margin-top:10px;  background-color: rgb(255, 140, 0); color: #ffff;">Iniciar Sesión</button>
+
+                <hr style="border-color:#0c8f71; width:100%; margin:15px 0;">
+
+                <div class="span-toSignIn" style="display:flex; flex-direction:column; gap:10px; align-items:center;">
+                    <span style="color:white;">¿No tienes una cuenta? | 
+                        <a class="sr-signup" href="SignIn.html" style="text-decoration:none;">Regístrate</a>
+                    </span>
+                    <a class="sr-login" href="catalogo.html" style="text-decoration:none;">Catálogo</a>
+                    <a class="sr-login" href="home.html" style="text-decoration:none;">Index</a>
+                </div>
+
+            </form>
+        </div>
+    </section>
+
+    <script src="/app/js/LogIn.js"></script>
+</body>
+</html>
